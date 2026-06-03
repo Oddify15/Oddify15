@@ -1,16 +1,36 @@
-## Hi there 👋
+## Hi 👋, I'm Oddify
 
-<!--
-**Oddify15/Oddify15** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a beginner programmer currently learning Python and exploring the world of software development.
 
-Here are some ideas to get you started:
+## 🌱 Currently Learning
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* Python
+* Problem Solving
+* Git & GitHub
+
+## 🎯 Goals
+
+* Build useful Python projects
+* Improve my programming skills
+* Contribute to open-source projects
+* Learn web development and software engineering
+
+## 🛠 Skills
+
+* Python (Beginner)
+* Git & GitHub (Learning)
+
+## 📚 Projects
+
+I'm currently working on small Python projects and learning by building.
+
+Some projects you might find here:
+
+* Snake, Water & Gun Game
+* Quiz Game
+
+## 📈 My Journey
+
+I started learning programming with Python and I'm continuously improving my skills through practice and projects.
+
+Thanks for visiting my profile! 😊
